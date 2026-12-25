@@ -1,8 +1,10 @@
-<p align="center">
-  <img src="assets/blueski-icon.png" alt="Blueski logo" width="128" height="128">
-</p>
-
-# Blueski
+<h1>
+  <a name="blueski"></a>
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/brand/blueski-compact.jpg">
+    <img src="docs/brand/blueski.jpg" width="100%" alt="Blueski — Messages from the terminal.">
+  </picture>
+</h1>
 
 Blueski is a small, AppleScript-only macOS daemon for sending and receiving
 Messages. It exposes a loopback HTTP API and CLI, watches the local Messages
@@ -11,6 +13,8 @@ and can forward signed webhooks.
 
 There is no injected library, private Messages framework, or native helper.
 Outbound messages always travel through `osascript` and Messages.app.
+
+[**Requirements**](#requirements) · [Install](#install) · [Usage](#use) · [Configuration](#configuration-and-state)
 
 ## Requirements
 
